@@ -121,6 +121,12 @@ app.get('/practice', (req, res) => {
 const AppError = require('./utils/appError');
 const globalErrorHandler = require('./middleware/errorController');
 
+app.get('/privacy-policy', (req, res) => {
+  res.sendFile(path.join(__dirname, './public/privacy-policy.html'));
+});
+
+
+
 // API 404 handler - handle undefined routes
 app.all('*', (req, res, next) => {
   next(new AppError(`Can't find ${req.originalUrl} on this server!`, 404));

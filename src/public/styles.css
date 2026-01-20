@@ -3123,4 +3123,11 @@ body {
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
 }
 
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #f39c12; /* highlight color */
+}
+
+
 /* End of Heatmap Styles */
